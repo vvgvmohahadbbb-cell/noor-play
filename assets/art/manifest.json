@@ -1,0 +1,1592 @@
+{
+ "sheets": {
+  "tiles": {
+   "file": "tiles.png",
+   "frames": {
+    "grass0": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "grass1": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "grass2": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "grass3": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "grass4": {
+     "x": 128,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "dirt0": {
+     "x": 160,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "dirt1": {
+     "x": 192,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "dirt2": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "dirt3": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "sand0": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "sand1": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "sand2": {
+     "x": 128,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "water0": {
+     "x": 160,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "water1": {
+     "x": 192,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "water2": {
+     "x": 0,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "water3": {
+     "x": 32,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "cave0": {
+     "x": 64,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "cave1": {
+     "x": 96,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "cave2": {
+     "x": 128,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "stone0": {
+     "x": 160,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "stone1": {
+     "x": 192,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "stone2": {
+     "x": 0,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "tree": {
+     "x": 32,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "rock": {
+     "x": 64,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "bush": {
+     "x": 96,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "flower": {
+     "x": 128,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "crop": {
+     "x": 160,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "floor": {
+     "x": 192,
+     "y": 96,
+     "w": 32,
+     "h": 32
+    },
+    "plank0": {
+     "x": 0,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    },
+    "plank1": {
+     "x": 32,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    },
+    "plank2": {
+     "x": 64,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    },
+    "wall": {
+     "x": 96,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    },
+    "door": {
+     "x": 128,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    },
+    "grave": {
+     "x": 160,
+     "y": 128,
+     "w": 32,
+     "h": 32
+    }
+   }
+  },
+  "decals": {
+   "file": "decals.png",
+   "frames": {
+    "tuft_a": {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "tuft_b": {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "tuft_c": {
+     "x": 32,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "pebble_a": {
+     "x": 48,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "pebble_b": {
+     "x": 64,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "twig": {
+     "x": 0,
+     "y": 16,
+     "w": 16,
+     "h": 16
+    },
+    "leaf": {
+     "x": 16,
+     "y": 16,
+     "w": 16,
+     "h": 16
+    },
+    "crack": {
+     "x": 32,
+     "y": 16,
+     "w": 16,
+     "h": 16
+    },
+    "barrel": {
+     "x": 48,
+     "y": 16,
+     "w": 16,
+     "h": 16
+    },
+    "crate": {
+     "x": 64,
+     "y": 16,
+     "w": 16,
+     "h": 16
+    },
+    "log": {
+     "x": 0,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    "sack": {
+     "x": 16,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    "pot": {
+     "x": 32,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    "stump": {
+     "x": 48,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    },
+    "gravel": {
+     "x": 64,
+     "y": 32,
+     "w": 16,
+     "h": 16
+    }
+   }
+  },
+  "player": {
+   "file": "player.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 40,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 80,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 120,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "player_warrior.png",
+    "at": "2026-12-14T17:34:39.271Z",
+    "sha1": "db7fb5d8fdb1bd3c46d6ee5e4228f6b6697934ef",
+    "pipeline": 6
+   }
+  },
+  "npc_trader": {
+   "file": "npc_trader.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 40,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 80,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 120,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "npc_trader.png",
+    "at": "2026-12-14T17:51:33.259Z",
+    "sha1": "e8ab8c7bb8ee196b5ddd0f003f430346bd2aa693",
+    "pipeline": 6
+   }
+  },
+  "npc_keeper": {
+   "file": "npc_keeper.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 40,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 80,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 120,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "npc_keeper.png",
+    "at": "2026-12-14T17:51:33.362Z",
+    "sha1": "6aeea7023efefb5f3b1731f24f89ef9fad9721d4",
+    "pipeline": 6
+   }
+  },
+  "npc_healer": {
+   "file": "npc_healer.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 40,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 80,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 120,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "npc_healer.png",
+    "at": "2026-12-14T17:51:33.514Z",
+    "sha1": "9fe9b6d62337d8f5bc93dd55e32a07bd0987b3dd",
+    "pipeline": 6
+   }
+  },
+  "npc_guide": {
+   "file": "npc_guide.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 40,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 80,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 120,
+     "y": 0,
+     "w": 40,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "npc_guide.png",
+    "at": "2026-12-14T17:51:33.564Z",
+    "sha1": "7fa58153f60d7dbdecce32abccbe0e9bc3718424",
+    "pipeline": 6
+   }
+  },
+  "slime": {
+   "file": "slime.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_slime.png",
+    "at": "2026-12-14T17:34:39.361Z",
+    "sha1": "c09d434b6d30e82af3f30e1d40d0eddfc72d37e4",
+    "pipeline": 6
+   }
+  },
+  "bat": {
+   "file": "bat.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_bat.png",
+    "at": "2026-12-14T17:34:39.771Z",
+    "sha1": "ad840f3a93f796a757569e4ce153ebceb2db83e0",
+    "pipeline": 6
+   }
+  },
+  "wolf": {
+   "file": "wolf.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_wolf.png",
+    "at": "2026-12-14T17:45:35.332Z",
+    "sha1": "bd2ab878a9c4c7e361027fe4afbf5bad08ac8179",
+    "pipeline": 6
+   }
+  },
+  "scorpion": {
+   "file": "scorpion.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_scorpion.png",
+    "at": "2026-12-14T17:45:35.403Z",
+    "sha1": "29de7b32c29b14f907c91bd3c5e53b60434221d4",
+    "pipeline": 6
+   }
+  },
+  "spider": {
+   "file": "spider.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_spider.png",
+    "at": "2026-12-14T17:46:56.355Z",
+    "sha1": "7f7b75b1ea4ee2f3d9b67cf2f0e603d19a678328",
+    "pipeline": 6
+   }
+  },
+  "golem": {
+   "file": "golem.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_golem.png",
+    "at": "2026-12-14T18:00:58.131Z",
+    "sha1": "b0cd26b36fff214556bd673f586618797c9e53ff",
+    "pipeline": 6
+   }
+  },
+  "wraith": {
+   "file": "wraith.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_wraith.png",
+    "at": "2026-12-14T17:34:39.846Z",
+    "sha1": "d86c3ba762a5553b14626ee90457d181f54cf0cf",
+    "pipeline": 6
+   }
+  },
+  "worm": {
+   "file": "worm.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_worm.png",
+    "at": "2026-12-14T18:00:58.384Z",
+    "sha1": "e48ee4d1f3b1c71afa065b29beccb5a881bcc36f",
+    "pipeline": 6
+   }
+  },
+  "warden": {
+   "file": "warden.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_warden.png",
+    "at": "2026-12-14T18:00:58.203Z",
+    "sha1": "d9e501793f39b93f30cba74c50cc912190612494",
+    "pipeline": 6
+   }
+  },
+  "beetle": {
+   "file": "beetle.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_beetle.png",
+    "at": "2026-12-14T17:34:39.815Z",
+    "sha1": "b479fc356d86b640e522be3fca95223c8d207386",
+    "pipeline": 6
+   }
+  },
+  "wasp": {
+   "file": "wasp.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_wasp.png",
+    "at": "2026-12-14T17:50:21.957Z",
+    "sha1": "e905c64b20230018e55b456dd9c37985783429c1",
+    "pipeline": 6
+   }
+  },
+  "crab": {
+   "file": "crab.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_crab.png",
+    "at": "2026-12-14T17:34:39.530Z",
+    "sha1": "b41c2d355525359d8bf9945906a865f21473139b",
+    "pipeline": 6
+   }
+  },
+  "shade": {
+   "file": "shade.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_shade.png",
+    "at": "2026-12-14T17:50:22.023Z",
+    "sha1": "b6730040081895aaf409ab58c5065d36c26c0487",
+    "pipeline": 6
+   }
+  },
+  "gravewarden": {
+   "file": "gravewarden.png",
+   "frames": {
+    "idle_down_0": {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_up_0": {
+     "x": 48,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_left_0": {
+     "x": 96,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    },
+    "idle_right_0": {
+     "x": 144,
+     "y": 0,
+     "w": 48,
+     "h": 48
+    }
+   },
+   "imported": {
+    "from": "monster_gravewarden.png",
+    "at": "2026-12-14T17:50:22.178Z",
+    "sha1": "e59f3dc1a0f4083fa4e0173c6c6673c4511d013e",
+    "pipeline": 6
+   }
+  },
+  "ui": {
+   "file": "ui.png",
+   "frames": {
+    "bag": {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "spark": {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "scroll": {
+     "x": 32,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "hall": {
+     "x": 48,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "chat": {
+     "x": 64,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "gear": {
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "coin": {
+     "x": 96,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "gem": {
+     "x": 112,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "sword": {
+     "x": 128,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "shield": {
+     "x": 144,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "hand": {
+     "x": 160,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "hammer": {
+     "x": 176,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "bell": {
+     "x": 192,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "potion": {
+     "x": 208,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   }
+  },
+  "items": {
+   "file": "items.png",
+   "frames": {
+    "item_sword": {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_bow": {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_armor": {
+     "x": 32,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_potion": {
+     "x": 48,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_food": {
+     "x": 64,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_mat": {
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_herb": {
+     "x": 96,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_gem": {
+     "x": 112,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_down_0": {
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    "item_down_1": {
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   }
+  },
+  "icons_currency": {
+   "file": "icons_currency.png",
+   "frames": {
+    "icon_coin": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_coin_pile": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gem_blue": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gem_green": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gem_purple": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gem_red": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_nugget": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_essence": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_currency.png",
+    "at": "2026-12-14T17:45:26.707Z",
+    "sha1": "3e8d7aad23349453f317ac5497acb7d45fb12a1e",
+    "pipeline": 6
+   }
+  },
+  "icons_potions": {
+   "file": "icons_potions.png",
+   "frames": {
+    "icon_health": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_energy": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_strength": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_speed": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_antidote": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_elixir": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_flask_empty": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_vial": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_potions.png",
+    "at": "2026-12-14T17:45:26.772Z",
+    "sha1": "f4476df13949eac316e0e805d12a6170481a950e",
+    "pipeline": 6
+   }
+  },
+  "icons_weapons": {
+   "file": "icons_weapons.png",
+   "frames": {
+    "icon_sword_iron": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_sword_steel": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_scimitar": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_dagger": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_bow_wood": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_bow_recurve": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_staff": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_spear": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_weapons.png",
+    "at": "2026-12-14T17:45:26.914Z",
+    "sha1": "37eca70475fdd008323f8446e3b0f77574c32bf1",
+    "pipeline": 6
+   }
+  },
+  "icons_armor": {
+   "file": "icons_armor.png",
+   "frames": {
+    "icon_chest_leather": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_chest_iron": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_robe_cloth": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_boots_leather": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_boots_iron": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gloves": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_helm": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_cloak": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_armor.png",
+    "at": "2026-12-14T17:45:26.957Z",
+    "sha1": "26eea9160e57d8632a3c449f759318148213a575",
+    "pipeline": 6
+   }
+  },
+  "icons_materials": {
+   "file": "icons_materials.png",
+   "frames": {
+    "icon_ore": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_log": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_hide": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_cloth": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_shard": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_coal": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_rope": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_vial_empty": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_materials.png",
+    "at": "2026-12-14T17:45:26.994Z",
+    "sha1": "7bf9382afc96ba1821dbed7e165b22114be3f9c0",
+    "pipeline": 6
+   }
+  },
+  "icons_ui": {
+   "file": "icons_ui.png",
+   "frames": {
+    "icon_bag": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_crossed_swords": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_scroll": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_map": {
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gear": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_speech": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_bell": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_house": {
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_ui.png",
+    "at": "2026-12-14T17:45:27.032Z",
+    "sha1": "6877341d66538c2afc58ad02ef3cdb658f2000aa",
+    "pipeline": 6
+   }
+  },
+  "icons_drops": {
+   "file": "icons_drops.png",
+   "frames": {
+    "icon_gel": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_wing": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_fang": {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_chitin": {
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_silk": {
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_scale": {
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32
+    },
+    "icon_herb": {
+     "x": 0,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "icon_gem": {
+     "x": 32,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    },
+    "icon_relic": {
+     "x": 64,
+     "y": 64,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_drops.png",
+    "at": "2026-12-14T17:48:48.239Z",
+    "sha1": "f33223e8888d4018b7f77306f1fdfc91f5834adf",
+    "pipeline": 6
+   }
+  },
+  "icons_food": {
+   "file": "icons_food.png",
+   "frames": {
+    "icon_bread": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_dates": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_food.png",
+    "at": "2026-12-14T17:48:48.287Z",
+    "sha1": "b382a55cfce2fc79abcc237208862dae3691f0e1",
+    "pipeline": 6
+   }
+  },
+  "icons_equipment_extra": {
+   "file": "icons_equipment_extra.png",
+   "frames": {
+    "icon_sword_light": {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    "icon_armor_light": {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   },
+   "imported": {
+    "from": "icons_equipment_extra.png",
+    "at": "2026-12-14T17:48:48.399Z",
+    "sha1": "8da5a309a2afa23304d94566fdac49be36b65045",
+    "pipeline": 6
+   }
+  }
+ }
+}

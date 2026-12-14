@@ -1,0 +1,212 @@
+{
+ "monster_slime.png": {
+  "sha1": "c09d434b6d30e82af3f30e1d40d0eddfc72d37e4",
+  "sheet": "slime",
+  "sheetSha1": "93f62f44478c84f3f6586d96ac079e774f6e49d3",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.362Z"
+ },
+ "monster_crab.png": {
+  "sha1": "b41c2d355525359d8bf9945906a865f21473139b",
+  "sheet": "crab",
+  "sheetSha1": "21117cb0a53fc8c7d8243ac9f1a1c8d2b39d2817",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.531Z"
+ },
+ "monster_bat.png": {
+  "sha1": "ad840f3a93f796a757569e4ce153ebceb2db83e0",
+  "sheet": "bat",
+  "sheetSha1": "520a962ab32ff5616e4afe3b9cb0d58e806e035a",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.771Z"
+ },
+ "monster_beetle.png": {
+  "sha1": "b479fc356d86b640e522be3fca95223c8d207386",
+  "sheet": "beetle",
+  "sheetSha1": "b35ad9f4534303c5c176251203421116f2b5904e",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.815Z"
+ },
+ "monster_wraith.png": {
+  "sha1": "d86c3ba762a5553b14626ee90457d181f54cf0cf",
+  "sheet": "wraith",
+  "sheetSha1": "0e8d0a0699f687d2c010ff5c9e0f8f5a56732661",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.846Z"
+ },
+ "player_warrior.png": {
+  "sha1": "db7fb5d8fdb1bd3c46d6ee5e4228f6b6697934ef",
+  "sheet": "player",
+  "sheetSha1": "5ae5a4db4328ae09e5e08feb05e8ba33fb6a6ef9",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:39.272Z"
+ },
+ "player_archer.png": {
+  "sha1": "58afa8c9a4f4b7efec84711c2b7e17f688ecd144",
+  "sheet": "player_archer",
+  "sheetSha1": "0b7d7a1760796db56a56ac792987c66cd31c666c",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:21.234Z"
+ },
+ "player_energy.png": {
+  "sha1": "e751d6b96e19ce8f2caa00b8f0809e021d130cfe",
+  "sheet": "player_energy",
+  "sheetSha1": "f7232ab558d210f5907fe37b42c751a0d5be9f2b",
+  "pipeline": 6,
+  "at": "2026-12-14T17:34:21.370Z"
+ },
+ "icons_currency.png": {
+  "sha1": "3e8d7aad23349453f317ac5497acb7d45fb12a1e",
+  "sheet": "icons_currency",
+  "sheetSha1": "b4cf28b54314c67a4c83a787c639d2372b3e1419",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:26.711Z"
+ },
+ "icons_potions.png": {
+  "sha1": "f4476df13949eac316e0e805d12a6170481a950e",
+  "sheet": "icons_potions",
+  "sheetSha1": "8fdfd65af7a21d761c62d0fffa6deed3484b7ae3",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:26.772Z"
+ },
+ "icons_weapons.png": {
+  "sha1": "37eca70475fdd008323f8446e3b0f77574c32bf1",
+  "sheet": "icons_weapons",
+  "sheetSha1": "249e18eb87b647c13a3978f701fc5511a6db2955",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:26.914Z"
+ },
+ "icons_armor.png": {
+  "sha1": "26eea9160e57d8632a3c449f759318148213a575",
+  "sheet": "icons_armor",
+  "sheetSha1": "0779f4963e2b67660e30fe2d928d203f119d05e5",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:26.957Z"
+ },
+ "icons_materials.png": {
+  "sha1": "7bf9382afc96ba1821dbed7e165b22114be3f9c0",
+  "sheet": "icons_materials",
+  "sheetSha1": "6fa21f4b2938eb46a42fdb4e63fab15f2f4a10f0",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:26.994Z"
+ },
+ "icons_ui.png": {
+  "sha1": "6877341d66538c2afc58ad02ef3cdb658f2000aa",
+  "sheet": "icons_ui",
+  "sheetSha1": "a6c65fcb5a81c828ab7ce18123f2afd3a5a56460",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:27.032Z"
+ },
+ "monster_wolf.png": {
+  "sha1": "bd2ab878a9c4c7e361027fe4afbf5bad08ac8179",
+  "sheet": "wolf",
+  "sheetSha1": "a1d4b81fbfe8705507248d4e6bd00f59c99a6913",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:35.333Z"
+ },
+ "monster_scorpion.png": {
+  "sha1": "29de7b32c29b14f907c91bd3c5e53b60434221d4",
+  "sheet": "scorpion",
+  "sheetSha1": "8ff3f8d47423d876c66a60590c87c23c300d4cde",
+  "pipeline": 6,
+  "at": "2026-12-14T17:45:35.404Z"
+ },
+ "monster_spider.png": {
+  "sha1": "7f7b75b1ea4ee2f3d9b67cf2f0e603d19a678328",
+  "sheet": "spider",
+  "sheetSha1": "f0a4315c57fe569de4a08826a8b7cb71f131deb8",
+  "pipeline": 6,
+  "at": "2026-12-14T17:46:56.356Z"
+ },
+ "icons_drops.png": {
+  "sha1": "f33223e8888d4018b7f77306f1fdfc91f5834adf",
+  "sheet": "icons_drops",
+  "sheetSha1": "94feade185dc62a01488ff881f48f2fb613685d6",
+  "pipeline": 6,
+  "at": "2026-12-14T17:48:48.240Z"
+ },
+ "icons_food.png": {
+  "sha1": "b382a55cfce2fc79abcc237208862dae3691f0e1",
+  "sheet": "icons_food",
+  "sheetSha1": "857d96f26d17776938a0fff083895b8679e7e8cf",
+  "pipeline": 6,
+  "at": "2026-12-14T17:48:48.287Z"
+ },
+ "icons_equipment_extra.png": {
+  "sha1": "8da5a309a2afa23304d94566fdac49be36b65045",
+  "sheet": "icons_equipment_extra",
+  "sheetSha1": "22354b0a34298da509a88293229232b4a37bf738",
+  "pipeline": 6,
+  "at": "2026-12-14T17:48:48.400Z"
+ },
+ "monster_golem.png": {
+  "sha1": "b0cd26b36fff214556bd673f586618797c9e53ff",
+  "sheet": "golem",
+  "sheetSha1": "7031633b0818e7da57095cf830564bf40755f80d",
+  "pipeline": 6,
+  "at": "2026-12-14T18:00:58.132Z"
+ },
+ "monster_wasp.png": {
+  "sha1": "e905c64b20230018e55b456dd9c37985783429c1",
+  "sheet": "wasp",
+  "sheetSha1": "652b88cc5fa6fdcfbc75fe35849ced27eaadaab7",
+  "pipeline": 6,
+  "at": "2026-12-14T17:50:21.957Z"
+ },
+ "monster_shade.png": {
+  "sha1": "b6730040081895aaf409ab58c5065d36c26c0487",
+  "sheet": "shade",
+  "sheetSha1": "81f6a6ed2c5ebec700e7478e62d416e3ec525fb0",
+  "pipeline": 6,
+  "at": "2026-12-14T17:50:22.028Z"
+ },
+ "monster_gravewarden.png": {
+  "sha1": "e59f3dc1a0f4083fa4e0173c6c6673c4511d013e",
+  "sheet": "gravewarden",
+  "sheetSha1": "def9a49da075dea38e37cf6e979ab23813a8ecd8",
+  "pipeline": 6,
+  "at": "2026-12-14T17:50:22.178Z"
+ },
+ "monster_worm.png": {
+  "sha1": "e48ee4d1f3b1c71afa065b29beccb5a881bcc36f",
+  "sheet": "worm",
+  "sheetSha1": "038207c0cb1ecb1ce92dd3bc571316d5cbbe2c11",
+  "pipeline": 6,
+  "at": "2026-12-14T18:00:58.384Z"
+ },
+ "monster_warden.png": {
+  "sha1": "d9e501793f39b93f30cba74c50cc912190612494",
+  "sheet": "warden",
+  "sheetSha1": "fed3b43dabdc25ecbb2d075300623c9297bf8a82",
+  "pipeline": 6,
+  "at": "2026-12-14T18:00:58.206Z"
+ },
+ "npc_trader.png": {
+  "sha1": "e8ab8c7bb8ee196b5ddd0f003f430346bd2aa693",
+  "sheet": "npc_trader",
+  "sheetSha1": "62a0642c6e60f7f130689f9a143662268095cc6f",
+  "pipeline": 6,
+  "at": "2026-12-14T17:51:33.260Z"
+ },
+ "npc_keeper.png": {
+  "sha1": "6aeea7023efefb5f3b1731f24f89ef9fad9721d4",
+  "sheet": "npc_keeper",
+  "sheetSha1": "33e06c00390ce4c9375d58ecc9808cf28329cd00",
+  "pipeline": 6,
+  "at": "2026-12-14T17:51:33.362Z"
+ },
+ "npc_healer.png": {
+  "sha1": "9fe9b6d62337d8f5bc93dd55e32a07bd0987b3dd",
+  "sheet": "npc_healer",
+  "sheetSha1": "bd246348e6f6b670e8d6f0033517feec882304cb",
+  "pipeline": 6,
+  "at": "2026-12-14T17:51:33.514Z"
+ },
+ "npc_guide.png": {
+  "sha1": "7fa58153f60d7dbdecce32abccbe0e9bc3718424",
+  "sheet": "npc_guide",
+  "sheetSha1": "c2335739740965d73d1cd07963ddcf3a9c2d58ae",
+  "pipeline": 6,
+  "at": "2026-12-14T17:51:33.564Z"
+ }
+}
